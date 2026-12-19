@@ -1,0 +1,91 @@
+R1 [GOOD sim=1.00] Rinaldi Marco; Primatesta Stefano; Guglieri Giorgio (2023) Applied Sciences 13(6):3464 DOI=10.3390/app13063464
+    IN : A Comparative Study for Control of Quadrotor UAVs
+    OUT: A Comparative Study for Control of Quadrotor UAVs
+
+R2 [GOOD sim=1.00] Shakeel Tanzeela; Arshad Jehangir; Jaffery Mujtaba Hussain;  (2022) Applied Sciences 12(18):9254 DOI=10.3390/app12189254
+    IN : A Comparative Study of Control Methods for X3D Quadrotor Feedback Trajectory Control
+    OUT: A Comparative Study of Control Methods for X3D Quadrotor Feedback Trajectory Control
+
+R3 [GOOD sim=1.00] Noordin A; Basri M A M; Mohamed Z (2019) Indonesian Journal of Electrical Enginee 7(2): DOI=10.52549/ijeei.v7i2.1149
+    IN : Sliding mode control for altitude and attitude stabilization of quadrotor UAV with external disturbance
+    OUT: Sliding mode control for altitude and attitude stabilization of quadrotor UAV with external disturbance
+
+R4 [GOOD sim=1.00] Luque-Vega L.; Castillo-Toledo B.; Loukianov Alexander G. (2012) Journal of the Franklin Institute 349(2):719-739 DOI=10.1016/j.jfranklin.2011.10.017
+    IN : Robust block second order sliding mode control for a quadrotor
+    OUT: Robust block second order sliding mode control for a quadrotor
+
+R5 [GOOD sim=1.00] Munoz Filiberto; Bonilla Moises; Espinoza Eduardo S.; Gonzal (2017) 2017 International Conference on Unmanne ():346-352 DOI=10.1109/icuas.2017.7991383
+    IN : Robust Trajectory Tracking for Unmanned Aircraft Systems Using High Order Sliding Mode Controllers-Observers
+    OUT: Robust trajectory tracking for unmanned aircraft systems using high order sliding mode controllers-observers
+
+R6 [GOOD sim=0.91] Muñoz Filiberto; Espinoza Eduardo S.; González-Hernández Ivá (2019) Journal of Intelligent &amp; Robotic Sys 93(1-2):55-72 DOI=10.1007/s10846-018-0880-y
+    IN : Robust Trajectory Tracking for UAS using a Nonsingular Terminal Modified Super-Twisting Sliding Mode Controller
+    OUT: Robust Trajectory Tracking for Unmanned Aircraft Systems using a Nonsingular Terminal Modified Super-Twisting Sliding Mode Controller
+
+R7 [GOOD sim=1.00] Shi Di; Wu Zhong; Chou Wusheng (2018) Electronics 7(8):128 DOI=10.3390/electronics7080128
+    IN : Super-Twisting Extended State Observer and Sliding Mode Controller for Quadrotor UAV Attitude System in Presence of Wind Gust and Actuator Faults
+    OUT: Super-Twisting Extended State Observer and Sliding Mode Controller for Quadrotor UAV Attitude System in Presence of Wind Gust and Actuator Faults
+
+R8 [GOOD sim=1.00] Lee Kyunghyun; Kim Sangkyeum; Kwak Seongwoo; You Kwanho (2021) Applied Sciences 11(4):1417 DOI=10.3390/app11041417
+    IN : Quadrotor Stabilization and Tracking Using Nonlinear Surface Sliding Mode Control and Observer
+    OUT: Quadrotor Stabilization and Tracking Using Nonlinear Surface Sliding Mode Control and Observer
+
+R9 [GOOD sim=1.00] Wang Ban; Yu Xiang; Mu Lingxia; Zhang Youmin (2019) Mechanical Systems and Signal Processing 120():727-743 DOI=10.1016/j.ymssp.2018.11.001
+    IN : Disturbance observer-based adaptive fault-tolerant control for a quadrotor helicopter subject to parametric uncertainties and external disturbances
+    OUT: Disturbance observer-based adaptive fault-tolerant control for a quadrotor helicopter subject to parametric uncertainties and external disturbances
+
+R10 [GOOD sim=1.00] Chen Mou; Xiong Shixun; Wu Qingxian (2021) IEEE Transactions on Systems, Man, and C 51(3):1414-1423 DOI=10.1109/tsmc.2019.2896891
+    IN : Tracking Flight Control of Quadrotor Based on Disturbance Observer
+    OUT: Tracking Flight Control of Quadrotor Based on Disturbance Observer
+
+R11 [GOOD sim=1.00] Wang Dong; Pan Quan; Shi Yang; Hu Jinwen; Zhao Chunhui (2021) IEEE Transactions on Cybernetics 51(10):5057-5068 DOI=10.1109/tcyb.2020.3043361
+    IN : Efficient Nonlinear Model Predictive Control for Quadrotor Trajectory Tracking: Algorithms and Experiment
+    OUT: Efficient Nonlinear Model Predictive Control for Quadrotor Trajectory Tracking: Algorithms and Experiment
+
+R12 [GOOD sim=1.00] Romero Angel; Sun Sihao; Foehn Philipp; Scaramuzza Davide (2022) IEEE Transactions on Robotics 38(6):3340-3356 DOI=10.1109/tro.2022.3173711
+    IN : Model Predictive Contouring Control for Time-Optimal Quadrotor Flight
+    OUT: Model Predictive Contouring Control for Time-Optimal Quadrotor Flight
+
+R13 [GOOD sim=1.00] Bangura Moses; Mahony Robert (2014) IFAC Proceedings Volumes 47(3):11773-11780 DOI=10.3182/20140824-6-za-1003.00203
+    IN : Real-time Model Predictive Control for Quadrotors
+    OUT: Real-time Model Predictive Control for Quadrotors
+
+R14 [GOOD sim=1.00] Okasha Mohamed; Kralev Jordan; Islam Maidul (2022) Aerospace 9(6):298 DOI=10.3390/aerospace9060298
+    IN : Design and Experimental Comparison of PID, LQR and MPC Stabilizing Controllers for Parrot Mambo Mini-Drone
+    OUT: Design and Experimental Comparison of PID, LQR and MPC Stabilizing Controllers for Parrot Mambo Mini-Drone
+
+R15 [GOOD sim=1.00] Guevara Bryan S.; Recalde Luis F.; Varela-Aldás José; Andalu (2023) Drones 7(2):144 DOI=10.3390/drones7020144
+    IN : A Comparative Study between NMPC and Baseline Feedback Controllers for UAV Trajectory Tracking
+    OUT: A Comparative Study between NMPC and Baseline Feedback Controllers for UAV Trajectory Tracking
+
+R16 [GOOD sim=1.00] Loquercio Antonio; Kaufmann Elia; Ranftl Rene; Dosovitskiy A (2020) IEEE Transactions on Robotics 36(1):1-14 DOI=10.1109/tro.2019.2942989
+    IN : Deep Drone Racing: From Simulation to Reality with Domain Randomization
+    OUT: Deep Drone Racing: From Simulation to Reality With Domain Randomization
+
+R17 [GOOD sim=1.00] Molchanov Artem; Chen Tao; Hönig Wolfgang; Preiss James A.;  (2019) 2019 IEEE/RSJ International Conference o ():59-66 DOI=10.1109/iros40897.2019.8967695
+    IN : Sim-to-(Multi)-Real: Transfer of Low-Level Robust Control Policies to Multiple Quadrotors
+    OUT: Sim-to-(Multi)-Real: Transfer of Low-Level Robust Control Policies to Multiple Quadrotors
+
+R18 [GOOD sim=0.91] Dionigi Alberto; Costante Gabriele; Loianno Giuseppe (2024) 2024 IEEE/RSJ International Conference o ():11812-11818 DOI=10.1109/iros58592.2024.10802831
+    IN : The Power of Input: Benchmarking Zero-Shot Sim-to-Real Transfer of RL Control Policies for Quadrotor Control
+    OUT: The Power of Input: Benchmarking Zero-Shot Sim-to-Real Transfer of Reinforcement Learning Control Policies for Quadrotor Control
+
+R19 [LOW_MATCH sim=0.29]  (2016) Disturbance Observer-Based Control ():31-52 DOI=10.1201/b16570-8
+    IN : Disturbance-Observer-Based Control and Related Methods: An Overview
+    OUT: An Overview
+
+R21 [GOOD sim=1.00] Sariyildiz Emre; Oboe Roberto; Ohnishi Kouhei (2020) IEEE Transactions on Industrial Electron 67(3):2042-2053 DOI=10.1109/tie.2019.2903752
+    IN : Disturbance Observer-Based Robust Control and Its Applications: 35th Anniversary Overview
+    OUT: Disturbance Observer-Based Robust Control and Its Applications: 35th Anniversary Overview
+
+R20 [GOOD sim=1.00] Powers Caitlin; Mellinger Daniel; Kushleyev Aleksandr; Kothm (2013) Springer Tracts in Advanced Robotics ():289-302 DOI=10.1007/978-3-319-00065-7_21
+    IN : Influence of Aerodynamics and Proximity Effects in Quadrotor Flight
+    OUT: Influence of Aerodynamics and Proximity Effects in Quadrotor Flight
+
+R22 [GOOD sim=0.90] He Xiang; Kou Gordon; Calaf Marc; Leang Kam K. (2019) Journal of Dynamic Systems, Measurement, 141(7):071013 DOI=10.1115/1.4043221
+    IN : In-Ground-Effect Modeling and Nonlinear Disturbance Observer for Multirotor UAV Control
+    OUT: In-Ground-Effect Modeling and Nonlinear-Disturbance Observer for Multirotor Unmanned Aerial Vehicle Control
+
+R23 [LOW_MATCH sim=0.55] Davis Edwin; Pounds Paul E. I. (2016) IEEE Robotics and Automation Letters 1(1):539-545 DOI=10.1109/lra.2016.2514351
+    IN : Passive Height Stability and Trajectory Repeatability of a Quadrotor Maneuvering in Ground Effect with Regulated Voltage Bus
+    OUT: Passive Position Control of a Quadrotor With Ground Effect Interaction
