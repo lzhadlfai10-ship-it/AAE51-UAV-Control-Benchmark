@@ -52,7 +52,7 @@ The early PID log was recorded at a lower sampling rate and is used only to docu
 - MAVROS endpoint used during testing: `udp://:14540@127.0.0.1:14580`.
 - Python 3 with NumPy, SciPy and Matplotlib. SciPy is used by the optional L-BFGS-B MPC solver path; offline analysis uses Matplotlib. The flight node also uses ROS and MAVROS message packages.
 
-The shell scripts use their own directory as the default runtime directory. In the original WSL image, this directory was `/home/adl/offboard_pid`; `adl` is only that machine's Linux username and is not a package name or required account. If your WSL username or workspace is different, either clone/copy this folder to your preferred location or set the optional variables below:
+The shell scripts use their own directory as the default runtime directory, so no particular WSL username is required. The examples use `$HOME/offboard_pid` only as a user-selected runtime location. If your WSL username or workspace is different, clone/copy this folder to your preferred location or set the optional variables below:
 
 - `FYP_RUNTIME_DIR`: directory containing `fyp_flight.py`, shell scripts, `fyp_data/` and `logs/`.
 - `PX4_DIR`: PX4-Autopilot source directory (default: `$HOME/PX4-Autopilot`).
