@@ -1,9 +1,13 @@
 #!/bin/bash
 # 后台启动 MAVROS
-DST=/home/adl/offboard_pid
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+DST="${FYP_RUNTIME_DIR:-$SCRIPT_DIR}"
+CATKIN_SETUP="${CATKIN_SETUP:-$HOME/catkin_ws/devel/setup.bash}"
 mkdir -p "$DST/logs"
 source /opt/ros/noetic/setup.bash
-source /home/adl/catkin_ws/devel/setup.bash 2>/dev/null
+if [ -f "$CATKIN_SETUP" ]; then
+  source "$CATKIN_SETUP"
+fi
 export ROS_MASTER_URI=http://127.0.0.1:11311
 nohup roslaunch mavros px4.launch fcu_url:="udp://:14540@127.0.0.1:14580" \
   > "$DST/logs/mavros_fyp.log" 2>&1 &

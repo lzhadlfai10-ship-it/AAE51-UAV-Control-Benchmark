@@ -1,6 +1,7 @@
 #!/bin/bash
 # 最多等待约 280s, 返回正式架次 CSV 计数与按配置分布
-D=/home/adl/offboard_pid/fyp_data
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+D="${FYP_DATA_DIR:-${FYP_RUNTIME_DIR:-$SCRIPT_DIR}/fyp_data}"
 n=0
 for i in $(seq 1 28); do
   n=$(ls "$D"/*_r[123]_*.csv 2>/dev/null | wc -l)

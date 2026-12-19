@@ -27,13 +27,14 @@ fyp_batch/
   wait_batch.sh          # Batch completion helper
   deploy.sh              # Copy scripts into WSL runtime directory
   analyze_fyp.py         # Recompute metrics, tables and figures from CSVs
-  fyp_data/              # 42 formal high-rate flight CSVs (+ smoke-test file)
+  fyp_data/              # 42 formal high-rate flight CSVs (3 reps x 7 controllers x 2 tasks)
   analysis_out/          # Per-run metrics, summary tables and report figures
 
 early_tests/
   offboard_height_pid.py # Early command-line PID gain-screening node
   controller_flight.py   # Earlier multi-controller implementation
   data/pid_log.csv       # Low-rate PID tuning log used for the tuning-history table
+  data/*rsmoke*.csv      # One pre-batch smoke flight; excluded from formal n=3 statistics
 
 reference_verification/
   literature_matrix.csv  # Literature matrix used during report preparation
@@ -51,14 +52,19 @@ The early PID log was recorded at a lower sampling rate and is used only to docu
 - MAVROS endpoint used during testing: `udp://:14540@127.0.0.1:14580`.
 - Python 3 with NumPy, SciPy and Matplotlib. SciPy is used by the optional L-BFGS-B MPC solver path; offline analysis uses Matplotlib. The flight node also uses ROS and MAVROS message packages.
 
-The scripts assume the WSL runtime directory is `/home/adl/offboard_pid`. Change paths in the shell scripts if your WSL user or workspace differs.
+The shell scripts use their own directory as the default runtime directory. In the original WSL image, this directory was `/home/adl/offboard_pid`; `adl` is only that machine's Linux username and is not a package name or required account. If your WSL username or workspace is different, either clone/copy this folder to your preferred location or set the optional variables below:
+
+- `FYP_RUNTIME_DIR`: directory containing `fyp_flight.py`, shell scripts, `fyp_data/` and `logs/`.
+- `PX4_DIR`: PX4-Autopilot source directory (default: `$HOME/PX4-Autopilot`).
+- `CATKIN_SETUP`: MAVROS/catkin workspace setup file (default: `$HOME/catkin_ws/devel/setup.bash`).
+- `FYP_DATA_DIR`: CSV directory used by `wait_batch.sh` (default: `$FYP_RUNTIME_DIR/fyp_data`).
 
 ## Run the batch
 
 Inside WSL:
 
 ```bash
-cd /home/adl/offboard_pid
+cd "$HOME/offboard_pid"   # or the directory where this package was copied
 
 bash fyp_cleanup.sh
 bash fyp_bg_px4.sh
@@ -73,7 +79,7 @@ python3 analyze_fyp.py fyp_data analysis_out
 From Windows PowerShell, the batch can be started with:
 
 ```powershell
-wsl -d Ubuntu-20.04 -- bash -lc "cd /home/adl/offboard_pid && bash run_batch.sh 3"
+wsl -d Ubuntu-20.04 -- bash -lc 'cd "$HOME/offboard_pid" && bash run_batch.sh 3'
 ```
 
 ## Output metrics

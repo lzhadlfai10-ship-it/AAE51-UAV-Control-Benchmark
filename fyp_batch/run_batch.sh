@@ -2,10 +2,14 @@
 # FYP 批量补测: 7 组控制器 x (height,square) x REP 次
 # 每次 fyp_flight.py 自动完成 起飞->任务->降落->disarm, 独立高频 CSV。
 # 用法: bash run_batch.sh [每任务重复次数, 默认3]
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+CATKIN_SETUP="${CATKIN_SETUP:-$HOME/catkin_ws/devel/setup.bash}"
 source /opt/ros/noetic/setup.bash
-source /home/adl/catkin_ws/devel/setup.bash 2>/dev/null
+if [ -f "$CATKIN_SETUP" ]; then
+  source "$CATKIN_SETUP"
+fi
 export ROS_MASTER_URI=http://127.0.0.1:11311
-cd /home/adl/offboard_pid || exit 1
+cd "${FYP_RUNTIME_DIR:-$SCRIPT_DIR}" || exit 1
 mkdir -p fyp_data logs
 
 REP="${1:-3}"

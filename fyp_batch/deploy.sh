@@ -1,7 +1,8 @@
 #!/bin/bash
 set -e
-SRC=/mnt/c/Users/adl/Doubao/chats/2026-09-16/new-chat/fyp_batch
-DST=/home/adl/offboard_pid
+SRC="${FYP_SRC_DIR:-$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)}"
+DST="${FYP_RUNTIME_DIR:-$HOME/offboard_pid}"
+mkdir -p "$DST"
 cp "$SRC/fyp_flight.py" "$DST/"
 cp "$SRC/fyp_start_px4.sh" "$SRC/fyp_start_mavros.sh" "$SRC/run_batch.sh" "$DST/"
 cd "$DST"
